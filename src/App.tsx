@@ -8,7 +8,8 @@ import {
   Sparkles,
   Printer,
   FileText,
-  ChevronRight
+  ChevronRight,
+  ExternalLink
 } from 'lucide-react';
 import { KPI_STATS } from './data/marketData';
 import { MarketOverviewTab } from './components/MarketOverviewTab';
@@ -96,7 +97,17 @@ export function App() {
               </p>
             </div>
 
-            <div className="flex items-center gap-2.5 no-print shrink-0">
+            <div className="flex flex-wrap items-center gap-2.5 no-print shrink-0">
+              <a
+                href="https://ydu-curriculum-ai-alignment.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl bg-cyan-600/20 hover:bg-cyan-600/30 border border-cyan-500/40 px-3.5 py-2 text-xs font-bold text-cyan-200 transition-colors"
+                title="開啟三院十系暨通識中心課程 AI 職能對齊 104 職缺獨立儀表板"
+              >
+                系所課程對齊 104 獨立儀表板
+                <ExternalLink className="w-3.5 h-3.5 text-cyan-300" />
+              </a>
               <button
                 onClick={() => window.print()}
                 className="inline-flex items-center gap-2 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 px-3.5 py-2 text-xs font-semibold text-slate-200 transition-colors cursor-pointer"

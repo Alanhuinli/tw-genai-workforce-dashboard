@@ -4,6 +4,8 @@ dist-ssr
 *.local
 .vercel
 .DS_Store
+ydu-curriculum-ai-alignment
+
 
 .vercel
 .env*
